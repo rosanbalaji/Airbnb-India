@@ -1,0 +1,18 @@
+export const categories = [
+  { id: 'All', label: 'All', icon: 'all' },
+  { id: 'Trending', label: 'Trending', icon: 'trending' },
+  { id: 'Beach', label: 'Beach', icon: 'beach' },
+  { id: 'Cabins', label: 'Cabins', icon: 'cabins' },
+  { id: 'Amazing pools', label: 'Amazing pools', icon: 'pools' },
+  { id: 'Countryside', label: 'Countryside', icon: 'countryside' },
+  { id: 'Mountains', label: 'Mountains', icon: 'mountains' },
+  { id: 'Tropical', label: 'Tropical', icon: 'tropical' },
+  { id: 'Amazing views', label: 'Amazing views', icon: 'views' },
+  { id: 'Lakefront', label: 'Lakefront', icon: 'lakefront' },
+  { id: 'Farms', label: 'Farms', icon: 'farms' },
+  { id: 'Islands', label: 'Islands', icon: 'islands' },
+  { id: 'Design', label: 'Design', icon: 'design' },
+  { id: 'National parks', label: 'National parks', icon: 'parks' },
+  { id: 'Luxe', label: 'Luxe', icon: 'luxe' },
+  { id: 'Popular', label: 'Popular', icon: 'popular' },
+];
